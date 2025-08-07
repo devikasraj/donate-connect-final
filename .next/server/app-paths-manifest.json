@@ -1,11 +1,6 @@
 {
+  "/page": "app/page.js",
   "/login/page": "app/login/page.js",
-  "/api/auth/login/route": "app/api/auth/login/route.js",
-  "/donor-dashboard/page": "app/donor-dashboard/page.js",
-  "/api/items/route": "app/api/items/route.js",
-  "/api/requests/route": "app/api/requests/route.js",
-  "/api/users/[id]/password/route": "app/api/users/[id]/password/route.js",
-  "/signup/page": "app/signup/page.js",
   "/receiver-dashboard/page": "app/receiver-dashboard/page.js",
-  "/api/chat/route": "app/api/chat/route.js"
+  "/donor-dashboard/page": "app/donor-dashboard/page.js"
 }
