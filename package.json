@@ -10,21 +10,23 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "^14.0.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "@prisma/client": "^6.13.0",
+    "autoprefixer": "^10.4.16",
+    "bcryptjs": "^3.0.2",
+    "date-fns": "^2.30.0",
     "firebase": "^10.7.0",
     "firebase-admin": "^12.0.0",
+    "lucide-react": "^0.294.0",
+    "next": "^14.0.0",
+    "postcss": "^8.4.32",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-dropzone": "^14.2.3",
     "react-firebase-hooks": "^5.1.1",
     "react-hook-form": "^7.48.0",
     "react-hot-toast": "^2.4.1",
-    "lucide-react": "^0.294.0",
-    "tailwindcss": "^3.3.0",
-    "autoprefixer": "^10.4.16",
-    "postcss": "^8.4.32",
-    "react-dropzone": "^14.2.3",
     "react-image-crop": "^10.1.8",
-    "date-fns": "^2.30.0"
+    "tailwindcss": "^3.3.0"
   },
   "devDependencies": {
     "@types/node": "^20.8.0",
@@ -32,9 +34,16 @@
     "@types/react-dom": "^18.2.0",
     "eslint": "^8.52.0",
     "eslint-config-next": "^14.0.0",
+    "prisma": "^6.13.0",
     "typescript": "^5.2.0"
   },
-  "keywords": ["donation", "charity", "community", "react", "nextjs"],
+  "keywords": [
+    "donation",
+    "charity",
+    "community",
+    "react",
+    "nextjs"
+  ],
   "author": "Donate&Connect Team",
   "license": "MIT"
-} 
+}
