@@ -1,0 +1,40 @@
+{
+  "name": "donate-connect",
+  "version": "1.0.0",
+  "description": "A platform connecting donors and receivers for item donations",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "firebase": "^10.7.0",
+    "firebase-admin": "^12.0.0",
+    "react-firebase-hooks": "^5.1.1",
+    "react-hook-form": "^7.48.0",
+    "react-hot-toast": "^2.4.1",
+    "lucide-react": "^0.294.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "react-dropzone": "^14.2.3",
+    "react-image-crop": "^10.1.8",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "eslint": "^8.52.0",
+    "eslint-config-next": "^14.0.0",
+    "typescript": "^5.2.0"
+  },
+  "keywords": ["donation", "charity", "community", "react", "nextjs"],
+  "author": "Donate&Connect Team",
+  "license": "MIT"
+} 

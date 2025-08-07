@@ -1,0 +1,67 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  name      String
+  role      String   // 'donor' or 'receiver'
+  location  String
+  phone     String?
+  createdAt DateTime @default(now())
+  items     Item[]   @relation("UserItems")
+  requests  Request[] @relation("UserRequests")
+  chats     Chat[]   @relation("UserChats")
+}
+
+model Item {
+  id          Int      @id @default(autoincrement())
+  donor       User     @relation("UserItems", fields: [donorId], references: [id])
+  donorId     Int
+  title       String
+  description String
+  category    String
+  condition   String
+  images      String   // Comma-separated URLs or file names
+  location    String
+  status      String   // 'available', 'requested', 'donated', 'expired'
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  requests    Request[]
+}
+
+model Request {
+  id              Int      @id @default(autoincrement())
+  item            Item     @relation(fields: [itemId], references: [id])
+  itemId          Int
+  donorId         Int
+  receiver        User     @relation("UserRequests", fields: [receiverId], references: [id])
+  receiverId      Int
+  receiverName    String
+  receiverLocation String
+  message         String
+  status          String   // 'pending', 'accepted', 'rejected', 'completed'
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  chats           Chat[]
+}
+
+model Chat {
+  id        Int      @id @default(autoincrement())
+  request   Request  @relation(fields: [requestId], references: [id])
+  requestId Int
+  sender    User     @relation("UserChats", fields: [senderId], references: [id])
+  senderId  Int
+  message   String
+  timestamp DateTime @default(now())
+}
